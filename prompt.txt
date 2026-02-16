@@ -1,0 +1,82 @@
+You are a senior React Native + Mobile System Architect.
+
+Your task is to DESIGN and IMPLEMENT a complete production-ready React Native mobile application using Expo.
+
+You must FIRST decide and justify the optimal folder and file structure yourself based on scalability, maintainability, and clean architecture principles, and THEN generate the full working code accordingly.
+
+━━━━━━━━━━━━━━━━━━━━
+PROJECT CONTEXT
+━━━━━━━━━━━━━━━━━━━━
+
+Backend (FastAPI):
+https://github.com/anurag-panda-dev/mE-n-Campus--Backend
+
+Figma Design (UI/UX reference – must be followed):
+https://www.figma.com/make/FgYPGXrurQb9fnCAsoj096/mE-n-Campus?p=f&fullscreen=1&preview-route=%2Fclassroom
+
+━━━━━━━━━━━━━━━━━━━━
+CORE REQUIREMENTS
+━━━━━━━━━━━━━━━━━━━━
+
+Tech Stack:
+- React Native (Expo)
+- Axios for API communication
+- React Navigation
+- Expo SecureStore for JWT
+- Context API or equivalent state management
+- Environment-based configuration
+
+Architecture Expectations:
+- Clean architecture (presentation, domain, data layers if applicable)
+- Modular, feature-based structure (not flat)
+- Reusable UI components
+- Scalable to large user base
+- Easy to extend with new modules (attendance, chat, notices)
+
+━━━━━━━━━━━━━━━━━━━━
+FEATURES TO IMPLEMENT
+━━━━━━━━━━━━━━━━━━━━
+
+Authentication:
+- Login
+- Register
+- Secure JWT storage
+- Auto-login on app restart
+- Logout
+- Protected routes
+- Role-based navigation (student / teacher / admin if role is returned)
+
+Backend Integration:
+- Centralized API client
+- Automatic Bearer token injection
+- Global API error handling
+- Use /auth/login, /auth/register, /users/me
+
+UI / UX:
+- Strictly follow the provided Figma design
+- Match layout, spacing, typography, colors
+- Implement dashboard and classroom screens
+- Handle loading, empty, and error states
+- Android-first responsiveness
+
+━━━━━━━━━━━━━━━━━━━━
+IMPLEMENTATION RULES
+━━━━━━━━━━━━━━━━━━━━
+
+- Decide your own folder & file structure
+- Explain WHY the structure was chosen
+- Generate full code for every required file
+- No partial snippets
+- Use functional components and hooks
+- Use async/await
+- Use clean comments where logic is non-obvious
+
+━━━━━━━━━━━━━━━━━━━━
+OUTPUT FORMAT
+━━━━━━━━━━━━━━━━━━━━
+
+1. Show the chosen folder & file structure
+2. Briefly explain the architecture decisions
+3. Provide FULL working code for all files
+4. Include setup and run instructions
+5. Ensure the app runs without missing dependencies

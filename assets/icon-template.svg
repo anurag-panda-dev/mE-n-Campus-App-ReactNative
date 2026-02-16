@@ -1,0 +1,36 @@
+<!-- 
+  Simple SVG Icon Template
+  Use this to create a basic icon, then convert to PNG using online tools
+  
+  To convert to PNG:
+  1. Copy this code
+  2. Visit: https://cloudconvert.com/svg-to-png
+  3. Create 1024x1024 PNG
+  4. Save as icon.png in assets/
+-->
+<svg width="1024" height="1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="#4A90E2" rx="180"/>
+  
+  <!-- Icon Content - Customize this -->
+  <g transform="translate(512, 512)">
+    <!-- School/Education Icon -->
+    <path d="M-240,-120 L0,-220 L240,-120 L240,120 L-240,120 Z" 
+          fill="white" 
+          stroke="white" 
+          stroke-width="20"/>
+    
+    <!-- Book/Door -->
+    <rect x="-60" y="-40" width="120" height="160" fill="#4A90E2"/>
+  </g>
+  
+  <!-- Text - App Name -->
+  <text x="512" y="900" 
+        font-family="Arial, sans-serif" 
+        font-size="120" 
+        font-weight="bold" 
+        fill="white" 
+        text-anchor="middle">
+    mE-n-Campus
+  </text>
+</svg>
